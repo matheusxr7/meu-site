@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site de Teste</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Bem-vindo ao meu site!</h1>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Sobre</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="apresentacao">
+            <h2>Aprendendo HTML e CSS 🎉</h2>
+            <p>Esse é um site de teste para praticar programação web.</p>
+            <a class="botao" href="https://www.instagram.com/matheusxr7/" target="_blank">Ver meu Instagram</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Feito por Matheus</p>
+    </footer>
+</body>
+</html>
